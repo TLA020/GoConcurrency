@@ -1,0 +1,62 @@
+[
+  {
+    "id": "faq-1",
+    "question": "How far in advance should I book?",
+    "answer": "We recommend booking at least 48 hours in advance to guarantee your preferred vehicle and chauffeur. For special events, multi-day tours, or peak travel periods (April–May tulip season, summer, Christmas), we advise booking 2–4 weeks ahead. Same-day requests are accommodated subject to availability.",
+    "category": "booking"
+  },
+  {
+    "id": "faq-2",
+    "question": "What is your cancellation policy?",
+    "answer": "Cancellations made more than 24 hours before the scheduled service are fully refunded. Cancellations within 24 hours incur a 50% charge. No-shows are charged in full. For multi-day bookings, our dedicated team will work with you to reschedule wherever possible.",
+    "category": "booking"
+  },
+  {
+    "id": "faq-3",
+    "question": "How do I know my chauffeur will find me at the airport?",
+    "answer": "Your chauffeur will be waiting in the arrivals hall holding a personalised name board. We track your flight in real time — if your flight is delayed or arrives early, your chauffeur adjusts accordingly. You will also receive a WhatsApp message with your chauffeur's name and direct number as soon as your flight lands.",
+    "category": "services"
+  },
+  {
+    "id": "faq-4",
+    "question": "Which airports do you serve?",
+    "answer": "Our primary hub is Amsterdam Schiphol (AMS), the Netherlands' main international gateway. We also serve Rotterdam The Hague Airport (RTM), Eindhoven Airport (EIN), and can arrange transfers to/from Brussels Zaventem (BRU) and Düsseldorf (DUS) on request.",
+    "category": "services"
+  },
+  {
+    "id": "faq-5",
+    "question": "Can I choose a specific vehicle?",
+    "answer": "Absolutely. During booking you can select your preferred vehicle from our fleet. Popular choices include the Mercedes-Benz S 580 for solo and couples travel, the Mercedes-Benz V 300d for groups or families, and the Rolls-Royce Ghost or Bentley Flying Spur for the most exclusive occasions. Vehicle availability is confirmed at the time of booking.",
+    "category": "vehicles"
+  },
+  {
+    "id": "faq-6",
+    "question": "Are child seats available?",
+    "answer": "Yes. Infant seats (0–13 kg), toddler seats (9–18 kg), and booster seats (15–36 kg) are all available free of charge. Please specify requirements at the time of booking so we can ensure the correct seat is fitted and properly installed before your journey.",
+    "category": "services"
+  },
+  {
+    "id": "faq-7",
+    "question": "Do your chauffeurs speak English?",
+    "answer": "All our chauffeurs are fully fluent in English and Dutch. Several also speak German, French, Spanish, Italian, or Mandarin. When completing your booking, you can note any language preferences and we will match you with the most suitable chauffeur.",
+    "category": "services"
+  },
+  {
+    "id": "faq-8",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit and debit cards (Visa, Mastercard, American Express), bank transfer, and corporate invoice billing. A 20% deposit is required to confirm your booking, with the balance due prior to travel. Corporate accounts with monthly invoicing are available upon application.",
+    "category": "booking"
+  },
+  {
+    "id": "faq-9",
+    "question": "Can you arrange restaurant reservations and attraction tickets?",
+    "answer": "Yes — our concierge team is at your disposal. We have established relationships with Amsterdam's finest restaurants and can secure bookings even when waiting lists are long. We also arrange priority access to the Rijksmuseum, Van Gogh Museum, Anne Frank House, and other top attractions.",
+    "category": "services"
+  },
+  {
+    "id": "faq-10",
+    "question": "Do you offer corporate account services?",
+    "answer": "We work with numerous multinationals, law firms, private equity houses, and luxury brands to provide ongoing corporate travel services. Corporate accounts benefit from dedicated account management, monthly consolidated invoicing, priority booking, and volume discounts. Contact our team to discuss a bespoke corporate agreement.",
+    "category": "booking"
+  }
+]

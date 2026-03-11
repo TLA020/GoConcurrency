@@ -1,0 +1,38 @@
+[
+  {
+    "id": "chauffeur-1",
+    "name": "Hendrik van der Berg",
+    "languages": ["Dutch", "English", "German"],
+    "experience": 14,
+    "specialties": ["VIP transfers", "Corporate travel", "Bespoke tours"],
+    "certifications": ["NL Professional Driver Licence", "First Aid Certified", "VIP Security Awareness"],
+    "bio": "With over 14 years of experience serving diplomats, executives, and discerning travellers, Hendrik brings unmatched local knowledge of the Netherlands. Born and raised in Amsterdam, he is equally comfortable navigating the city's historic canals and the open Dutch countryside."
+  },
+  {
+    "id": "chauffeur-2",
+    "name": "Isabelle Fontaine",
+    "languages": ["Dutch", "English", "French", "Spanish"],
+    "experience": 9,
+    "specialties": ["Luxury tourism", "Airport transfers", "Shopping excursions"],
+    "certifications": ["NL Professional Driver Licence", "First Aid Certified", "Hospitality & Concierge Training"],
+    "bio": "Isabelle's background in five-star hotel concierge services gives her an innate understanding of luxury hospitality. Fluent in four languages, she creates seamless experiences for international guests and is a trusted favourite among returning visitors."
+  },
+  {
+    "id": "chauffeur-3",
+    "name": "Marco de Vries",
+    "languages": ["Dutch", "English", "Italian"],
+    "experience": 11,
+    "specialties": ["Corporate events", "Multi-day tours", "Gala evenings"],
+    "certifications": ["NL Professional Driver Licence", "Advanced Defensive Driving", "Event Logistics Management"],
+    "bio": "Marco has built a reputation for meticulous punctuality and an encyclopaedic knowledge of Dutch history and culture. His background in event logistics makes him the preferred choice for high-profile corporate clients and film industry productions visiting the Netherlands."
+  },
+  {
+    "id": "chauffeur-4",
+    "name": "Annika Hoekstra",
+    "languages": ["Dutch", "English", "Mandarin"],
+    "experience": 7,
+    "specialties": ["Asian luxury tourism", "Museum & cultural tours", "Family travel"],
+    "certifications": ["NL Professional Driver Licence", "First Aid Certified", "Cultural Sensitivity Training"],
+    "bio": "Annika's Mandarin fluency makes her the ideal guide for guests from China, Hong Kong, Singapore, and beyond. Her passion for Dutch art and architecture allows her to narrate journeys through the Netherlands with genuine depth and enthusiasm."
+  }
+]

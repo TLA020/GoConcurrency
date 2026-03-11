@@ -1,0 +1,109 @@
+[
+  {
+    "id": "full-day-chauffeur",
+    "name": "Full-Day Chauffeur",
+    "slug": "full-day-chauffeur",
+    "description": "Your personal chauffeur at your disposal for the entire day, wherever you wish to go across the Netherlands.",
+    "longDescription": "Experience the ultimate freedom with a dedicated chauffeur for a full day. Whether you are attending business meetings in Amsterdam, exploring historic Delft, or visiting the tulip fields of Keukenhof, your chauffeur will be at your service from morning until evening. We handle all logistics so you can focus on what matters most.",
+    "startingPrice": 750,
+    "currency": "EUR",
+    "duration": "8–12 hours",
+    "inclusions": [
+      "Dedicated chauffeur for 8 hours (extensions available)",
+      "Luxury vehicle of your choice",
+      "Complimentary water & refreshments",
+      "Real-time traffic management",
+      "Flexible itinerary changes",
+      "Meet & greet service",
+      "All motorway tolls included",
+      "Complimentary wait time up to 15 minutes per stop"
+    ],
+    "highlights": [
+      "Explore Amsterdam's canal districts in style",
+      "Day trips to Keukenhof, Delft, or The Hague",
+      "Shopping excursions to luxury boutiques",
+      "Business travel with in-car Wi-Fi available"
+    ],
+    "icon": "🚗"
+  },
+  {
+    "id": "airport-transfer",
+    "name": "Airport Transfer",
+    "slug": "airport-transfer",
+    "description": "Seamless, punctual transfers between Amsterdam Schiphol and your hotel, villa, or any destination in the Netherlands.",
+    "longDescription": "Start and end your journey in absolute comfort. Our chauffeurs monitor your flight in real time, adjusting pickup times for any delays or early arrivals. You will be greeted in the arrivals hall with a personalised name board, and your luggage will be handled with care. We guarantee zero waiting — your vehicle is ready the moment you clear customs.",
+    "startingPrice": 120,
+    "currency": "EUR",
+    "duration": "One way",
+    "inclusions": [
+      "Meet & greet in arrivals hall",
+      "Flight tracking & free waiting time (60 min for international flights)",
+      "Luggage assistance",
+      "Complimentary still & sparkling water",
+      "Child seats available on request",
+      "All tolls and parking fees included",
+      "24/7 availability"
+    ],
+    "highlights": [
+      "Schiphol to central Amsterdam from €120",
+      "Schiphol to Rotterdam from €180",
+      "Corporate account billing available",
+      "Pre-booked itinerary for multi-city trips"
+    ],
+    "icon": "✈️"
+  },
+  {
+    "id": "bespoke-tours",
+    "name": "Bespoke Netherlands Tour",
+    "slug": "bespoke-tours",
+    "description": "Curated private tours of the Netherlands' most iconic and hidden-gem destinations, crafted around your interests.",
+    "longDescription": "The Netherlands is far more than Amsterdam. Our bespoke tour service lets you discover windmills in Kinderdijk, masterworks in the Rijksmuseum, cheese markets in Gouda, tulip fields stretching to the horizon, and medieval city centres largely unchanged since the Golden Age. Every itinerary is personally crafted by our concierge team to match your pace, passions, and schedule.",
+    "startingPrice": 650,
+    "currency": "EUR",
+    "duration": "Half day to multi-day",
+    "inclusions": [
+      "Personal concierge itinerary planning",
+      "Bilingual chauffeur-guide",
+      "Luxury vehicle throughout",
+      "Restaurant & attraction reservations",
+      "Complimentary refreshments",
+      "Flexible route adjustments",
+      "Photography stops on request",
+      "All tolls and parking included"
+    ],
+    "highlights": [
+      "Keukenhof tulip gardens (seasonal)",
+      "Kinderdijk windmill heritage site",
+      "Delft & The Hague royal day trip",
+      "Amsterdam canal house & museum tour",
+      "Dutch countryside & cheese farm visit"
+    ],
+    "icon": "🗺️"
+  },
+  {
+    "id": "on-demand-waiting",
+    "name": "On-Demand & Waiting Service",
+    "slug": "on-demand-waiting",
+    "description": "Flexible hourly chauffeur service — perfect for shopping trips, evening events, restaurant hopping, or business appointments.",
+    "longDescription": "When you need a chauffeur on standby but do not require a full day, our hourly waiting service is the ideal solution. Ideal for gala dinners, theatre evenings, shopping on P.C. Hooftstraat, or back-to-back business meetings. Book a minimum of two hours and extend as your day unfolds. Your chauffeur waits discreetly and is ready at a moment's notice.",
+    "startingPrice": 180,
+    "currency": "EUR",
+    "duration": "2-hour minimum",
+    "inclusions": [
+      "Minimum 2-hour booking",
+      "Chauffeur on standby throughout",
+      "Complimentary refreshments",
+      "Vehicle parked nearby at all times",
+      "Flexible pick-up at any location",
+      "All tolls included",
+      "Evening & late-night availability"
+    ],
+    "highlights": [
+      "Shopping on P.C. Hooftstraat",
+      "Evening at the Royal Concertgebouw",
+      "Restaurant dinner & nightlife",
+      "Corporate event transportation"
+    ],
+    "icon": "⏱️"
+  }
+]

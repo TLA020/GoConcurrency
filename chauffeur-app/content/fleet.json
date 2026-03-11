@@ -1,0 +1,112 @@
+[
+  {
+    "id": "mercedes-s-class",
+    "name": "Mercedes-Benz S 580",
+    "make": "Mercedes-Benz",
+    "model": "S 580 4MATIC",
+    "year": 2024,
+    "class": "Ultra-Luxury Sedan",
+    "capacity": 3,
+    "luggage": 3,
+    "amenities": [
+      "Burmester® 4D surround sound",
+      "Rear-seat entertainment screens",
+      "Massage seats",
+      "Ambient lighting (64 colours)",
+      "Chilled refreshment compartment",
+      "Wi-Fi hotspot",
+      "Privacy glass",
+      "Climate-controlled rear cabin"
+    ],
+    "imageAlt": "Midnight black Mercedes-Benz S 580 luxury sedan parked on a cobblestone Amsterdam canal street",
+    "category": "sedan"
+  },
+  {
+    "id": "bmw-7-series",
+    "name": "BMW 760i xDrive",
+    "make": "BMW",
+    "model": "760i xDrive",
+    "year": 2024,
+    "class": "Executive Luxury Sedan",
+    "capacity": 3,
+    "luggage": 3,
+    "amenities": [
+      "Bowers & Wilkins Diamond surround sound",
+      "Executive rear seating with leg rest",
+      "Panoramic Sky Lounge roof",
+      "Rear entertainment system",
+      "Wireless charging",
+      "Wi-Fi hotspot",
+      "Fragrance system",
+      "Heated & cooled seats"
+    ],
+    "imageAlt": "Graphite grey BMW 760i xDrive executive sedan against a backdrop of Dutch architecture",
+    "category": "sedan"
+  },
+  {
+    "id": "mercedes-v-class",
+    "name": "Mercedes-Benz V 300d",
+    "make": "Mercedes-Benz",
+    "model": "V 300d AVANTGARDE",
+    "year": 2023,
+    "class": "Luxury People Carrier",
+    "capacity": 6,
+    "luggage": 8,
+    "amenities": [
+      "Captain chairs with fold-out tables",
+      "Climate control (3-zone)",
+      "Privacy glass",
+      "Individual reading lights",
+      "USB charging at every seat",
+      "Wi-Fi hotspot",
+      "Refrigerated drinks cabinet",
+      "Extra luggage space"
+    ],
+    "imageAlt": "Obsidian black Mercedes-Benz V 300d luxury van configured for executive group travel",
+    "category": "van"
+  },
+  {
+    "id": "rolls-royce-ghost",
+    "name": "Rolls-Royce Ghost",
+    "make": "Rolls-Royce",
+    "model": "Ghost Series II",
+    "year": 2023,
+    "class": "Ultra-Premium Limousine",
+    "capacity": 3,
+    "luggage": 2,
+    "amenities": [
+      "Starlight headliner (1,340 fibre-optic stars)",
+      "Bespoke Rolls-Royce audio system",
+      "Hand-stitched leather interior",
+      "Lambswool floor mats",
+      "Rear champagne cooler",
+      "Gallery fascia",
+      "Whisper-quiet cabin",
+      "Individual rear climate control"
+    ],
+    "imageAlt": "Silver Rolls-Royce Ghost Series II gliding past Amsterdam's Herengracht canal at dusk",
+    "category": "limousine"
+  },
+  {
+    "id": "bentley-flying-spur",
+    "name": "Bentley Flying Spur",
+    "make": "Bentley",
+    "model": "Flying Spur V8",
+    "year": 2023,
+    "class": "Grand Touring Luxury Sedan",
+    "capacity": 3,
+    "luggage": 3,
+    "amenities": [
+      "Naim for Bentley audio system",
+      "Rotating display veneer panel",
+      "Hand-stitched diamond-quilted leather",
+      "Rear entertainment & Wi-Fi",
+      "Heated, ventilated & massaging seats",
+      "Airline-style folding tables",
+      "Crystal champagne flutes",
+      "Privacy partition"
+    ],
+    "imageAlt": "Bentley Flying Spur V8 in Verdant finish on a tree-lined Dutch boulevard",
+    "category": "sedan"
+  }
+]

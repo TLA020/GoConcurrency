@@ -1,0 +1,82 @@
+[
+  {
+    "id": "t1",
+    "name": "James & Catherine Whitmore",
+    "country": "United Kingdom",
+    "rating": 5,
+    "text": "Absolutely extraordinary. Hendrik collected us from Schiphol in a spotless S-Class and the whole week felt like a VIP dream. He knew every hidden restaurant, every shortcut, and had impeccable manners throughout. We have already booked again for spring.",
+    "date": "2024-10-18",
+    "service": "Full-Day Chauffeur",
+    "hasPhoto": false
+  },
+  {
+    "id": "t2",
+    "name": "Yuki Tanaka",
+    "country": "Japan",
+    "rating": 5,
+    "text": "From the moment Isabelle met me at arrivals with my name board to the final drop-off, every detail was perfect. The Rolls-Royce was breathtaking and she spoke fluent English throughout. The tulip garden visit she arranged last-minute was simply unforgettable.",
+    "date": "2024-09-04",
+    "service": "Bespoke Netherlands Tour",
+    "hasPhoto": false
+  },
+  {
+    "id": "t3",
+    "name": "Ricardo & Sofia Mendez",
+    "country": "United States",
+    "rating": 5,
+    "text": "We have used private car services in New York, London, and Paris. Élite Chauffeurs matches — and in some respects exceeds — the very best. The Bentley Flying Spur was a highlight in itself, and Marco's knowledge of Dutch history made the journey genuinely educational.",
+    "date": "2024-08-22",
+    "service": "Bespoke Netherlands Tour",
+    "hasPhoto": false
+  },
+  {
+    "id": "t4",
+    "name": "Sheikh Hamdan Al-Rashid",
+    "country": "United Arab Emirates",
+    "rating": 5,
+    "text": "Exceptional discretion and professionalism. My family of five were accommodated in the V-Class and every request was fulfilled without hesitation. The concierge team organised museum reservations, restaurant bookings, and even a private canal boat — a truly five-star service.",
+    "date": "2024-07-30",
+    "service": "Full-Day Chauffeur",
+    "hasPhoto": false
+  },
+  {
+    "id": "t5",
+    "name": "Margot Dupont",
+    "country": "France",
+    "rating": 5,
+    "text": "Je recommande sans réserve. Isabelle a été parfaite — ponctuelle, élégante, et d'une discrétion absolue. Le véhicule était immaculé et le service au niveau des meilleurs hôtels de luxe. Pour mes futurs voyages à Amsterdam, je ne ferai appel qu'à Élite Chauffeurs.",
+    "date": "2024-06-14",
+    "service": "Airport Transfer",
+    "hasPhoto": false
+  },
+  {
+    "id": "t6",
+    "name": "Edward & Fiona Blackwell",
+    "country": "Australia",
+    "rating": 5,
+    "text": "We booked a three-day bespoke tour covering Amsterdam, Delft, and Kinderdijk. Annika was outstanding — her passion for Dutch culture was infectious and her recommendations for restaurants were spot-on. The BMW 7 Series was supremely comfortable for the long drives. Worth every cent.",
+    "date": "2024-05-19",
+    "service": "Bespoke Netherlands Tour",
+    "hasPhoto": false
+  },
+  {
+    "id": "t7",
+    "name": "Chen Wei",
+    "country": "China",
+    "rating": 5,
+    "text": "安妮卡的普通话非常流利，服务无可挑剔。我们一家三口在荷兰度过了完美的假期，每一个细节都安排得恰到好处。豪华车辆和专业的服务让我们感到宾至如归。强烈推荐！",
+    "date": "2024-04-08",
+    "service": "Full-Day Chauffeur",
+    "hasPhoto": false
+  },
+  {
+    "id": "t8",
+    "name": "Valentina Rossi",
+    "country": "Italy",
+    "rating": 5,
+    "text": "Una esperienza da sogno. Marco ci ha portati in giro per i canali di Amsterdam e poi a Delft — il tutto con eleganza e puntualità assoluta. L'auto era magnifica e il servizio degno di un hotel cinque stelle. Torneremo sicuramente.",
+    "date": "2024-03-25",
+    "service": "On-Demand & Waiting Service",
+    "hasPhoto": false
+  }
+]

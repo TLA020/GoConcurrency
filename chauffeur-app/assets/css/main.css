@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-chauffeur-darkest text-chauffeur-text;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  ::selection {
+    background-color: rgba(201, 168, 76, 0.3);
+    color: #f0d080;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #111111;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #c9a84c;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e0c068;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-chauffeur-gold text-chauffeur-darkest font-semibold text-sm tracking-widest uppercase transition-all duration-300 hover:bg-chauffeur-gold-light hover:shadow-gold focus:outline-none focus:ring-2 focus:ring-chauffeur-gold focus:ring-offset-2 focus:ring-offset-chauffeur-darkest;
+  }
+
+  .btn-gold-outline {
+    @apply inline-flex items-center justify-center px-8 py-3 border border-chauffeur-gold text-chauffeur-gold font-semibold text-sm tracking-widest uppercase transition-all duration-300 hover:bg-chauffeur-gold hover:text-chauffeur-darkest focus:outline-none focus:ring-2 focus:ring-chauffeur-gold focus:ring-offset-2 focus:ring-offset-chauffeur-darkest;
+  }
+
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl lg:text-5xl text-white;
+  }
+
+  .gold-line {
+    @apply w-16 h-0.5 bg-chauffeur-gold mx-auto my-4;
+  }
+
+  .luxury-card {
+    @apply bg-chauffeur-dark border border-chauffeur-border transition-all duration-300 hover:border-chauffeur-gold/50 hover:shadow-gold;
+  }
+
+  .input-luxury {
+    @apply w-full bg-chauffeur-darker border border-chauffeur-border text-chauffeur-text placeholder-chauffeur-text-muted px-4 py-3 focus:outline-none focus:border-chauffeur-gold focus:ring-1 focus:ring-chauffeur-gold transition-colors duration-200;
+  }
+
+  .label-luxury {
+    @apply block text-xs font-semibold tracking-widest text-chauffeur-text-muted uppercase mb-2;
+  }
+}

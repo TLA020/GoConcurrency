@@ -1,0 +1,104 @@
+[
+  {
+    "id": "route-ams-schiphol",
+    "slug": "amsterdam-schiphol-airport-transfer",
+    "title": "Amsterdam City ↔ Schiphol Airport Transfer",
+    "description": "Luxury private chauffeur transfer between Amsterdam Schiphol Airport and Amsterdam city centre. Fast, punctual, and supremely comfortable.",
+    "from": "Amsterdam City Centre",
+    "to": "Amsterdam Airport Schiphol (AMS)",
+    "duration": "20–35 minutes",
+    "highlights": [
+      "Flight tracking & free 60-minute wait",
+      "Meet & greet with name board in arrivals",
+      "Luggage assistance to the vehicle",
+      "No surge pricing — fixed luxury rate",
+      "Available 24/7, 365 days a year"
+    ],
+    "price": 120
+  },
+  {
+    "id": "route-ams-rotterdam",
+    "slug": "amsterdam-to-rotterdam-chauffeur",
+    "title": "Amsterdam to Rotterdam Luxury Transfer",
+    "description": "Premium private chauffeur service between Amsterdam and Rotterdam — the Netherlands' two most dynamic cities, connected in style.",
+    "from": "Amsterdam",
+    "to": "Rotterdam",
+    "duration": "1 hour 15 minutes",
+    "highlights": [
+      "Direct route via A13 or scenic alternative",
+      "Stop at Delft en route on request",
+      "Corporate class in-car amenities",
+      "Chilled refreshments throughout",
+      "Door-to-door from any Amsterdam address"
+    ],
+    "price": 220
+  },
+  {
+    "id": "route-ams-the-hague",
+    "slug": "amsterdam-to-the-hague-chauffeur",
+    "title": "Amsterdam to The Hague Chauffeur Service",
+    "description": "Arrive in the Dutch seat of government and royal capital in the comfort and elegance befitting the occasion.",
+    "from": "Amsterdam",
+    "to": "The Hague (Den Haag)",
+    "duration": "55 minutes",
+    "highlights": [
+      "Transfer to government ministries & embassies",
+      "Peace Palace & Binnenhof visits",
+      "Combine with Scheveningen beach stop",
+      "Bilingual chauffeur available",
+      "Return transfers from €180"
+    ],
+    "price": 190
+  },
+  {
+    "id": "route-keukenhof",
+    "slug": "amsterdam-keukenhof-tulip-tour",
+    "title": "Amsterdam to Keukenhof Tulip Gardens",
+    "description": "A private luxury day trip from Amsterdam to Keukenhof — the world's most spectacular flower garden, in full bloom from late March to mid-May.",
+    "from": "Amsterdam",
+    "to": "Keukenhof Gardens, Lisse",
+    "duration": "40 minutes each way",
+    "highlights": [
+      "Seasonal (late March – mid-May)",
+      "Private entrance tickets arrangeable",
+      "Photography at tulip fields en route",
+      "Combine with Leiden or Haarlem",
+      "Flexible departure times"
+    ],
+    "price": 280
+  },
+  {
+    "id": "route-amsterdam-bruges",
+    "slug": "amsterdam-to-bruges-day-trip",
+    "title": "Amsterdam to Bruges Private Day Trip",
+    "description": "Cross into Belgium for a stunning private day excursion to medieval Bruges — the most beautifully preserved city in northern Europe.",
+    "from": "Amsterdam",
+    "to": "Bruges, Belgium",
+    "duration": "2 hours 30 minutes",
+    "highlights": [
+      "Full-day excursion with your chauffeur",
+      "Historic city centre exploration",
+      "Chocolate, lace & canal boat recommendations",
+      "Michelin-starred lunch reservations available",
+      "Return the same evening or stay overnight"
+    ],
+    "price": 680
+  },
+  {
+    "id": "route-kinderdijk",
+    "slug": "amsterdam-kinderdijk-windmills-tour",
+    "title": "Amsterdam to Kinderdijk Windmill Tour",
+    "description": "A UNESCO World Heritage journey from Amsterdam to Kinderdijk's iconic 18th-century windmill complex — the symbol of Dutch ingenuity.",
+    "from": "Amsterdam",
+    "to": "Kinderdijk, South Holland",
+    "duration": "1 hour 15 minutes",
+    "highlights": [
+      "19 original Dutch windmills in one breathtaking landscape",
+      "UNESCO World Heritage Site",
+      "Combine with Rotterdam Cube Houses & Markthal",
+      "Boat tour through the windmill polder available",
+      "Expert chauffeur narration en route"
+    ],
+    "price": 320
+  }
+]
