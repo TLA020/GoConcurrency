@@ -6,7 +6,7 @@ import testimonialsData from '~/content/testimonials.json'
 import faqsData from '~/content/faqs.json'
 import routesData from '~/content/routes.json'
 
-export function useContent() {
+export function useChauffeurContent() {
   const getServices = (): Service[] => servicesData as Service[]
 
   const getServiceBySlug = (slug: string): Service | undefined =>

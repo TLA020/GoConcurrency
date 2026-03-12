@@ -356,10 +356,10 @@
 
 <script setup lang="ts">
 import { useBookingStore } from '~/stores/booking'
-import { useContent } from '~/composables/useContent'
+import { useChauffeurContent } from '~/composables/useChauffeurContent'
 
 const bookingStore = useBookingStore()
-const { getFleet, getVehicleById } = useContent()
+const { getFleet, getVehicleById } = useChauffeurContent()
 const fleet = getFleet()
 
 const nuxtRoute = useRoute()

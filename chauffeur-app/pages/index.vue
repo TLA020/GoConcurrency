@@ -10,9 +10,9 @@
 </template>
 
 <script setup lang="ts">
-import { useContent } from '~/composables/useContent'
+import { useChauffeurContent } from '~/composables/useChauffeurContent'
 
-const { getServices, getFleet, getTestimonials, getFaqs } = useContent()
+const { getServices, getFleet, getTestimonials, getFaqs } = useChauffeurContent()
 
 const services = getServices()
 const fleet = getFleet()

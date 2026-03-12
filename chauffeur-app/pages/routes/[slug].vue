@@ -152,13 +152,13 @@
 </template>
 
 <script setup lang="ts">
-import { useContent } from '~/composables/useContent'
+import { useChauffeurContent } from '~/composables/useChauffeurContent'
 import type { Route } from '~/types'
 
 const nuxtRoute = useRoute()
 const slug = nuxtRoute.params.slug as string
 
-const { getRouteBySlug, getRoutes } = useContent()
+const { getRouteBySlug, getRoutes } = useChauffeurContent()
 
 const route = computed<Route | undefined>(() => getRouteBySlug(slug))
 const routes = getRoutes()

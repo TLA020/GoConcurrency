@@ -68,9 +68,9 @@
 </template>
 
 <script setup lang="ts">
-import { useContent } from '~/composables/useContent'
+import { useChauffeurContent } from '~/composables/useChauffeurContent'
 
-const { getTestimonials, getAverageRating } = useContent()
+const { getTestimonials, getAverageRating } = useChauffeurContent()
 const testimonials = getTestimonials()
 const averageRating = getAverageRating()
 

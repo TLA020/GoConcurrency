@@ -31,9 +31,9 @@
 </template>
 
 <script setup lang="ts">
-import { useContent } from '~/composables/useContent'
+import { useChauffeurContent } from '~/composables/useChauffeurContent'
 
-const { getServices } = useContent()
+const { getServices } = useChauffeurContent()
 const services = getServices()
 
 useSeoMeta({
